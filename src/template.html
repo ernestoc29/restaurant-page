@@ -11,9 +11,9 @@
     <header class="header">
         <p class="title">Steakhouse</p>
         <nav class="tabs-container">
-            <button class="tabs">Home</button>
-            <button class="tabs">Menu</button>
-            <button class="tabs">About</button>
+            <button id="home" class="tabs active">Home</button>
+            <button id="menu" class="tabs">Menu</button>
+            <button id="about" class="tabs">About</button>
         </nav>
     </header>
 
@@ -21,38 +21,49 @@
         <div class="home">
             <div class="hero">
                 <div class="left">
-                    <h1 class="hero-text">"The Best Steak in NYC"</h1>
+                    <h1 class="hero-text">The Best Steak in NYC</h1>
+                    <p class="tagline">Premium USDA Prime Beef</p>
                     <button id="hero-btn">View Menu</button>
                 </div>
 
                 <img src="./images/hero.png" alt="steak on a plate" class="hero-img">
             </div>
 
+            <div class="welcome">
+                <p class="welcome-title">Welcome to Steakhouse</p>
+                <p class="welcome-desc">Where premium cuts, exceptional service,<br>and unforgettable evenings come
+                    together.</p>
+            </div>
+
             <div class="featured-dishes">
                 <h2 class="featured-title">Featured Dishes</h2>
-                <div class="featured-item">
-                    <img src="./images/ribeye.jpg" alt="ribeye steak" class="featured-img">
-                    <p class="featured-desc">Ribeye</p>
-                </div>
-                <div class="featured-item">
-                    <img src="./images/filet-mignon.jpg" alt="filet mignon" class="featured-img">
-                    <p class="featured-desc">Filet Mignon</p>
-                </div>
-                <div class="featured-item">
-                    <img src="./images/wagyu.jpg" alt="wagyu steak" class="featured-img">
-                    <p class="featured-desc">Wagyu</p>
+                <div class="featured-item-container">
+                    <div class="featured-item">
+                        <img src="./images/ribeye.jpg" alt="ribeye steak" class="featured-img">
+                        <p class="featured-desc">Ribeye</p>
+                    </div>
+                    <div class="featured-item">
+                        <img src="./images/filet-mignon.jpg" alt="filet mignon" class="featured-img">
+                        <p class="featured-desc">Filet Mignon</p>
+                    </div>
+                    <div class="featured-item">
+                        <img src="./images/wagyu.jpg" alt="wagyu steak" class="featured-img">
+                        <p class="featured-desc">Wagyu</p>
+                    </div>
                 </div>
             </div>
 
             <div class="opening">
                 <h2 class="opening-title">Opening Hours</h2>
-                <div class="days">
-                    <p class="day">Mon-Fri</p>
-                    <p class="day">Sat-Sun</p>
+
+                <div class="opening-row">
+                    <p>Monday - Friday</p>
+                    <p>11:00 AM - 10:00 PM</p>
                 </div>
-                <div class="times">
-                    <p class="time">11AM-10PM</p>
-                    <p class="time">10AM-11PM</p>
+
+                <div class="opening-row">
+                    <p>Saturday - Sunday</p>
+                    <p>10:00 AM - 11:00 PM</p>
                 </div>
             </div>
         </div>
