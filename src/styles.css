@@ -21,13 +21,13 @@
 
 * {
     box-sizing: border-box;
+    font-family: "Montserrat", Arial, Helvetica, sans-serif;;
 }
 
 body {
     background-color: #0d0d0d;
     color: white;
     padding: 0 2rem;
-    font-family: "Montserrat", Arial, Helvetica, sans-serif;
 }
 
 .title {
@@ -76,8 +76,8 @@ body {
 
 .hero {
     height: 90vh;
-    display: grid;
-    grid-template-columns: 1fr 1.4fr;
+    display: flex;
+    justify-content: center;
     align-items: center;
     gap: 4rem;
 }
@@ -100,6 +100,7 @@ body {
 .tagline {
     font-family: "Playfair Display", serif;
     font-size: 20px;
+    font-style: italic;
 }
 
 .hero-img {
@@ -176,4 +177,33 @@ body {
     height: 300px;
     max-width: 350px;
     object-fit: cover;
+}
+
+.opening {
+    max-width: 700px;
+    margin: 8rem auto;
+    padding: 2.5rem;
+    border-radius: 12px;
+}
+
+.opening-title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+
+.opening-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+    border-bottom: 1px solid rgba(255,255,255,.08);
+}
+
+.opening-row:last-child {
+    border-bottom: none;
+}
+
+.opening-row p {
+    margin: 0;
 }
