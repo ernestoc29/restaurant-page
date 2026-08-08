@@ -264,3 +264,54 @@ body {
     color: rgb(255, 217, 0);
     font-weight: 600;
 }
+
+.about {
+    max-width: 1000px;
+    margin: 8rem auto;
+    text-align: center;
+}
+
+.about-title {
+    font-size: 4rem;
+    margin-bottom: 4rem;
+}
+
+.restaurant-photo {
+    width: 100%;
+    max-width: 900px;
+    height: 500px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 6rem;
+}
+
+.story {
+    max-width: 700px;
+    margin: 0 auto 7rem;
+}
+
+.story-header,
+.visit-header {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.story-para {
+    color: #b5b5b5;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.visit {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 3rem;
+}
+
+.location {
+    font-style: normal;
+    color: #b5b5b5;
+    line-height: 2;
+    font-size: 1rem;
+}
