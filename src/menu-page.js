@@ -117,7 +117,7 @@ const menuManager = (() => {
 
         const item1 = createItem("New York Cheesecake", 12);
         const item2 = createItem("Chocolate Lava Cake", 14);
-        const item3 = createItem("Creamed Spinach", 12);
+        const item3 = createItem("Key Lime Pie", 15);
 
         desserts.append(item1, item2, item3);
 
