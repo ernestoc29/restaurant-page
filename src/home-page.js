@@ -1,7 +1,9 @@
+import menuManager from "./menu-page.js";
+
 import heroImage from "./images/hero.png";
-import ribeye from "./images/ribeye.png";
+import ribeye from "./images/ribeye.jpg";
 import filetMignon from "./images/filet-mignon.jpg";
-import wagyu from "./images/wagyu.png";
+import wagyu from "./images/wagyu.jpg";
 
 const homepageManager = (() => {
     function addHero(container) {
@@ -138,14 +140,24 @@ const homepageManager = (() => {
         container.appendChild(openingContainer);
     }
 
-    function attachEventListeners(container) {
+    function attachEventListener(container) {
         const heroMenuBtn = container.querySelector("#hero-btn");
+        heroMenuBtn.addEventListener("click", menuManager.renderMenu)
+    }
 
-        // import render menu function later
+    function switchHeader() {
+        const headerBtns = document.querySelectorAll(".tabs");
+        const homeBtn = document.getElementById("home");
+
+        headerBtns.forEach(btn => {
+            btn.classList.remove("active");
+        });
+
+        homeBtn.classList.add("active");
     }
 
     function renderHome() {
-        const content = document.getElementById("content");
+        const content = document.querySelector("#content");
         content.innerHTML = "";
 
         const home = document.createElement("div");
@@ -157,10 +169,10 @@ const homepageManager = (() => {
         addWelcome(home);
         addFeaturedDishes(home);
         addOpening(home);
-        attachEventListeners(home);
+        attachEventListener(home);
     }
 
-    return { renderHome }
+    return { renderHome, switchHeader }
 })();
 
 export default homepageManager;
