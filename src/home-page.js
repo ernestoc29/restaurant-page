@@ -142,7 +142,10 @@ const homepageManager = (() => {
 
     function attachEventListener(container) {
         const heroMenuBtn = container.querySelector("#hero-btn");
-        heroMenuBtn.addEventListener("click", menuManager.renderMenu)
+        heroMenuBtn.addEventListener("click", () => {
+            menuManager.renderMenu();
+            menuManager.switchHeader();
+        })
     }
 
     function switchHeader() {
